@@ -3,7 +3,7 @@
 
 The Dental implants paramus are a great choice for those who want their teeth and jawline to last. They are made from titanium, which is strong and durable, so you won't have to worry about your implants falling out. 
 
-The  _**[Dental implants paramus](www.dentistparamusnj.com/implants.html)**_ are placed in the jawbone, where they fuse with the bone. This makes them more stable than bridges or crowns, which are placed in the tooth socket.
+The  _**[Dental implants paramus](http://www.dentistparamusnj.com/implants.html)**_ are placed in the jawbone, where they fuse with the bone. This makes them more stable than bridges or crowns, which are placed in the tooth socket.
 
 Traditional tooth implant replacement solutions only recreate the crown (the white portion that makes up your smile) of natural teeth, but with Dental Implant therapy you can get back all aspects including roots hidden beneath gum lines which will help prevent age related problems such as deterioration or hunched appearance due this lack- thereof.
 
